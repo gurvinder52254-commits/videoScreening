@@ -1,0 +1,63 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM64/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# Local NuGet package cache and pinned SDK (machine-specific, not source)
+.nuget/
+.dotnet-cli/
+
+# Test and coverage output
+[Tt]est[Rr]esult*/
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.trx
+
+# Logs and build diagnostics
+*.log
+build-diagnostic.log
+
+# Secrets. The Groq API key is supplied through the
+# SCREENSHAREPROTECTEDAPP_Groq__ApiKey environment variable, never through a committed file.
+appsettings.Local.json
+appsettings.*.Local.json
+appsettings.Development.json
+*.secrets.json
+secrets.json
+.env
+.env.*
+
+# Offline speech models. These are large third-party downloads rather than project source.
+# See README.md for the download and extraction steps.
+assets/models/
+
+# Ad-hoc proof screenshots. These are full-desktop captures that expose machine names, file
+# paths, and unrelated on-screen content, so they are kept local per the diagnostics rule in
+# AGENTS.md. Record manual verification in docs/ManualTestMatrix.md instead.
+capture-proof*.png
+release-capture-proof*.png
+
+# OS noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Stray scratch artifacts
+*.tmp
+write-test.tmp

@@ -1,0 +1,40 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScreenShareProtectedApp.Desktop", "src\ScreenShareProtectedApp.Desktop\ScreenShareProtectedApp.Desktop.csproj", "{A9DDB2C5-4219-489A-8486-D082530147BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScreenShareProtectedApp.Tests", "tests\ScreenShareProtectedApp.Tests\ScreenShareProtectedApp.Tests.csproj", "{84BB2845-4C24-42BE-81A6-0567E6779082}"
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|Any CPU = Debug|Any CPU
+    Release|Any CPU = Release|Any CPU
+    Debug|x64 = Debug|x64
+    Release|x64 = Release|x64
+  EndGlobalSection
+  GlobalSection(ProjectConfigurationPlatforms) = postSolution
+    {A9DDB2C5-4219-489A-8486-D082530147BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {A9DDB2C5-4219-489A-8486-D082530147BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {A9DDB2C5-4219-489A-8486-D082530147BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {A9DDB2C5-4219-489A-8486-D082530147BD}.Release|Any CPU.Build.0 = Release|Any CPU
+    {A9DDB2C5-4219-489A-8486-D082530147BD}.Debug|x64.ActiveCfg = Debug|x64
+    {A9DDB2C5-4219-489A-8486-D082530147BD}.Debug|x64.Build.0 = Debug|x64
+    {A9DDB2C5-4219-489A-8486-D082530147BD}.Release|x64.ActiveCfg = Release|x64
+    {A9DDB2C5-4219-489A-8486-D082530147BD}.Release|x64.Build.0 = Release|x64
+    {84BB2845-4C24-42BE-81A6-0567E6779082}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {84BB2845-4C24-42BE-81A6-0567E6779082}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {84BB2845-4C24-42BE-81A6-0567E6779082}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {84BB2845-4C24-42BE-81A6-0567E6779082}.Release|Any CPU.Build.0 = Release|Any CPU
+    {84BB2845-4C24-42BE-81A6-0567E6779082}.Debug|x64.ActiveCfg = Debug|x64
+    {84BB2845-4C24-42BE-81A6-0567E6779082}.Debug|x64.Build.0 = Debug|x64
+    {84BB2845-4C24-42BE-81A6-0567E6779082}.Release|x64.ActiveCfg = Release|x64
+    {84BB2845-4C24-42BE-81A6-0567E6779082}.Release|x64.Build.0 = Release|x64
+  EndGlobalSection
+  GlobalSection(SolutionProperties) = preSolution
+    HideSolutionNode = FALSE
+  EndGlobalSection
+  GlobalSection(ExtensibilityGlobals) = postSolution
+    SolutionGuid = {15EF69BB-5161-4E25-A60D-9ACC75BA08C6}
+  EndGlobalSection
+EndGlobal
